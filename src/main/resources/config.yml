@@ -1,0 +1,18 @@
+# v1.5.0
+
+settings:
+  excluded-players:
+    - lunahook
+
+messages:
+  prefix: "&7[&6RandomTeams&7]"
+  no-teams-active: "&cNo teams are currently active."
+  teams-already-exist: "&cTeams already exist. Use &e/endteams &cbefore creating new ones."
+  min-teams: "&cMinimum team count is 2."
+  max-teams: "&cMaximum team count is 8."
+  not-enough-players: "&cNot enough players online. Need at least &e{count}&c."
+  confirm-end: "&cUse &e/endteams --confirm &cto delete all teams."
+  ended: "&aAll teams have been deleted."
+  created: "&aTeams have been created!"
+  invalid-number: "&cUsage: /rollteams <2-8>"
+  player-assigned: "&e{player} &ajoined and has been placed in the &r{team}&a team!"

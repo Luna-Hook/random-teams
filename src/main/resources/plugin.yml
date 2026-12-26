@@ -1,0 +1,37 @@
+name: RandomTeams
+version: 1.5.0
+main: com.randomteams.RandomTeamsPlugin
+api-version: '1.21'
+commands:
+  rollteams:
+    description: Split players into random teams
+    usage: /<command> <2-8>
+  endteams:
+    description: Delete all teams and reset
+    usage: /<command> [--confirm]
+  randomteams:
+    description: RandomTeams utility commands
+    usage: /<command> <help|version>
+  recordingtoggle:
+    description: Toggle recording mode (adds 📹 icon in tablist)
+    aliases: [rt, rtoggle]
+    usage: /<command>
+  myteam:
+    description: Show your team and its members
+    usage: /<command>
+  teamslist:
+    description: List all teams and their members
+    usage: /<command>
+  addtoplayer:
+    description: Add a player to a team
+    usage: /<command> <player> <team>
+  removeplayer:
+    description: Remove a player from their team
+    usage: /<command> <player>
+permissions:
+  randomteams.use:
+    description: Allows using RandomTeams commands
+    default: op
+  randomteams.admin:
+    description: Allows managing team membership
+    default: op
